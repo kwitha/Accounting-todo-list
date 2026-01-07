@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accounting Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accounting_container">
+        <h1>Accounting Todo List</h1>
+
+        <input type="text" id="taskInput" placeholder="Enter task">
+        
+        <input type="date" id="dueDate">
+
+        <select id="category">
+            <option value="">Select category</option>
+            <option value="Invoice">Invoice</option>
+            <option value="Tax">Tax</option>
+            <option value="Payroll">Payroll</option>
+        </select>
+
+        <button id="addBtn">Add Task</button>
+        <ul id="tasklist"></ul>
+    </div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
